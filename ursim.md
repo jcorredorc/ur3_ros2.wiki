@@ -71,10 +71,10 @@ ros2 launch ur_robot_driver ur_control.launch.py ur_type:=ur3 robot_ip:=172.17.0
 8. Usar con Moveit
 
 ```
-ros2 launch ur_moveit_config ur_moveit.launch.py ur_type:=ur5e launch_rviz:=true
+ros2 launch ur_moveit_config ur_moveit.launch.py ur_type:=ur3 launch_rviz:=true
 ```
 
-9. Extra: Hay un script en el paquete del driver para ejecutar el docker de ursim
+9. Extra: Hay un script en el paquete del driver para ejecutar el contenedor de ursim
 
 ```
 ros2 run ur_client_library start_ursim.sh
