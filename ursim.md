@@ -12,6 +12,11 @@ $ sudo apt-get update
 $ sudo apt-get install docker-ce docker-ce-cli containerd.io
 ```
 
+```
+$ sudo groupadd docker
+$ sudo usermod -aG docker $USER
+```
+
 2.  bajar imagen docker, ver [doc oficial de ur](https://docs.ros.org/en/ros2_packages/humble/api/ur_robot_driver/installation/ursim_docker.html)
 
 ```
