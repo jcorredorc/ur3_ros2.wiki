@@ -28,7 +28,7 @@ ros2 run xacro xacro src/vacuum_gripper_description/urdf/vacuum_gripper.xacro -o
 ```
 
 
-lanzar el xacro desde un launch
+lanzar el xacro desde un launch, el archivo launch_gripper.py, publica el urdf para ser visualizado el gripper solo.
 
 
 ```
@@ -39,5 +39,5 @@ ros2 launch vacuum_gripper_description launch_gripper.py
 [] Incluir en el llamado el parámetro para solo mostrar el gripper o para generarlo con otro xacro puesto en un robot (el UR3)
 
 ```
-ros2 launch vacuum_gripper_description your_launch_file.launch.py gripper_only:=false
+ros2 launch vacuum_gripper_description launch_gripper.py gripper_only:=false
 ```
